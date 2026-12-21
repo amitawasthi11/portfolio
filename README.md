@@ -1,5 +1,7 @@
 # Personal digital home
 
+visit : https://portfolio-tawny-six-91a9p2u13k.vercel.app/
+
 Use Node 24 and npm from this directory. Run `npm install`, then `npm run dev`. Visit http://localhost:3000. For production run `npm run build` then `npm start`.
 
 With no SANITY_PROJECT_ID, the site uses app/data.ts. Alex Morgan is fictional. The sample résumé, generic network destinations, sample writing and Unsplash photography are demonstration material. AlphaMatrix is based on the supplied description and the matrix artwork is an illustration. Connecting a project replaces **all** demo records, including AlphaMatrix. No automatic writes occur.
